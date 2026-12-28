@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "运行风场监测演示",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/qt_opengl_viewer.exe",
+      "cwd": "${workspaceFolder}",
+      "MIMode": "gdb",
+      "miDebuggerPath": "D:/QT6/Tools/mingw1120_64/bin/gdb.exe",
+      "environment": [
+        { "name": "PATH", "value": "D:\\QT6\\6.7.0\\mingw_64\\bin;D:\\QT6\\Tools\\mingw1120_64\\bin;${env:PATH}" }
+      ],
+      "preLaunchTask": "配置并编译",
+      "externalConsole": false
+    }
+  ]
+}

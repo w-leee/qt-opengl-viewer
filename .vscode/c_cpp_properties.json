@@ -1,0 +1,21 @@
+{
+  "version": 4,
+  "configurations": [
+    {
+      "name": "Qt MinGW",
+      "compilerPath": "D:/QT6/Tools/mingw1120_64/bin/g++.exe",
+      "intelliSenseMode": "windows-gcc-x64",
+      "cppStandard": "c++17",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "D:/QT6/6.7.0/mingw_64/include",
+        "D:/QT6/6.7.0/mingw_64/include/QtCore",
+        "D:/QT6/6.7.0/mingw_64/include/QtGui",
+        "D:/QT6/6.7.0/mingw_64/include/QtWidgets",
+        "D:/QT6/6.7.0/mingw_64/include/QtOpenGL",
+        "D:/QT6/6.7.0/mingw_64/include/QtOpenGLWidgets"
+      ],
+      "compileCommands": "${workspaceFolder}/build/compile_commands.json"
+    }
+  ]
+}
